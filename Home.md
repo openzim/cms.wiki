@@ -1,4 +1,4 @@
-Kiwix CMS
+openZIM CMS
 =========
 
 We distribute thousands of ZIM files and dozens of update/new ones each day. *All* are created by the Zimfarm and published more or less automatically on https://download.kiwix.org. The catalog is automatically updated once a day at https://download.kiwix.org/library/library_zim.xml for the static version and at https://library.kiwix.org (OPDS) for the dymamic/API/service version (based on library_zim.xml).
