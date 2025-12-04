@@ -19,7 +19,9 @@ The CMS core concept is the *Title*, as an entry in a Library. The *Title* descr
 
 A *Collection* gathers together a list of Titles. Many Collections can share a single Title.
 
-Each ZIM file entering the CMS has to pass trough the *Quarantine*. The Quarantine is a place where the ZIM file wait to be associated to a Title and then to a Collection.
+Each ZIM file entering the CMS has to pass trough the *Quarantine* and *Staging* storage locations:
+* The Quarantine is a place where the ZIM file waits to be associated to a Title. Once associated to a Title, the ZIM file is moved to Staging.
+* Once in Staging, the Title *Maturity* level will drive the publishing strategy (for example `dev` meaning "no check, we want to see an output" or `robust` meaning "no reason to not publish straight to prod"). 
 
 Each ZIM file *Book* should be attached to a *Title* and this process of matching a *Book* to a *Title* is called “reconciliation”. Reconciliation would normally happen automatically (via ZIM metadata like the `Name`). Should it fail (there are many reasons for it to), it will  be done manually. Each ZIM file (*Book*/revision) is identified by its UUID.
 
