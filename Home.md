@@ -13,11 +13,17 @@ Publishing is all about managing the central catalog/library: how it is presente
 
 # Concepts
 
-The CMS core concept is the *Title*, as an entry in a Library. The *Title* describes a piece with a `Name`, `Title`, `Description`, `Location` and a few other metadata.
+A *Book* is the abstract representation of a ZIM file metadata.
 
-ZIM Catalog lists *Books* which are representations of the *Title*, as a ZIM files. *Title*s can be split across different *flavors*: *with pictures*, *with videos*, *introduction only*, etc. Each *Book* can also have multiple dated revisions.
+The CMS core concept is the *Title*, as an entry in a Library. The *Title* describes a piece sharing a common `Name`, `Title`, `Description` metadata. One *Title* gathers different *flavors*: *with pictures*, *with videos*, *introduction only*, etc. One title gathers different revision of Books too.
 
-Each ZIM file *Book* should be attached to a *Title* and this process of matching a *Book* to a *Title* is called “reconciliation”. Reconciliation would normally happen automatically via the the ZIM `Name` metadata. Should it fail (there are many reasons for it to), it will  be done manually. Each ZIM file (*Book*/revision) is identified by its UUID.
+A *Collection* gathers together a list of Titles. Many Collections can share a single Title.
+
+Each ZIM file entering the CMS has to pass trough the *Quarantine*. The Quarantine is a place where the ZIM file wait to be associated to a Title and then to a Collection.
+
+Each ZIM file *Book* should be attached to a *Title* and this process of matching a *Book* to a *Title* is called “reconciliation”. Reconciliation would normally happen automatically (via ZIM metadata like the `Name`). Should it fail (there are many reasons for it to), it will  be done manually. Each ZIM file (*Book*/revision) is identified by its UUID.
+
+Each Collection provides its own *Catalog*, ie. a listing of its chosen Books (usually, most recent one per Title and Flavour).
 
 Beside the core *Title* management, the CMS has two other types of important concepts:
 
