@@ -27,18 +27,25 @@ Each ZIM file *Book* should be attached to a *Title* and this process of matchin
 
 Each Collection provides its own *Catalog*, ie. a listing of its chosen Books (usually, most recent one per Title and Flavour).
 
+
+***
+
+**Everything below this line is old "ideas" which have not been validated again in 2026**
+
+# Oldies 
+
 Beside the core *Title* management, the CMS has two other types of important concepts:
 
 * **Ingesters** are responsible for bringing books (and optional associated metadata) into the CMS. First one will be the Zimfarm ingester, to work off Zimfarm generated ZIM files. Another one would allow manually adding a ZIM file.
 * **Digesters** are responsible for exporting views of the CMS database. First one will be the one generating the `library.xml` file for the central Cataglog with latest revisions of published Books. Other ones could generate an RSS feed, or an XLS export of a subset of the data.
 
-# Additional modules
+## Additional modules
 
 
 * A notification handler
 * A “garbage collector” in charge of removing old revisions and detecting incoherence like: revisions of the same title in two different directories, other kind of oddities.
 
-# Features
+## Features
 
 * Minimal User mgmt + auth, only two roles: anonymous, publisher.
 * First-time ingestion of book collection from library.xml
@@ -56,7 +63,7 @@ Beside the core *Title* management, the CMS has two other types of important con
 * Logs for publish/un-publish actions with basic search/filter
  * Corresponding atom feed
 
-## Technical Stack
+### Technical Stack
 
 * Python 3.8+
 * MariaDB server
