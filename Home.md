@@ -7,7 +7,7 @@ This works fine but the automatic nature of the process limits us in several way
 
 # GOAL
 
-The Kiwix CMS is the publishing counter-part of the Zimfarm. Zimfarm Zimfarm allows non-tech people to manage ZIM creation ; CMS is a Web tool allowing non-tech people to handle publishing of ZIM files.
+The Kiwix CMS is the publishing counter-part of the Zimfarm. Zimfarm allows non-tech people to manage ZIM creation ; CMS is a Web tool allowing non-tech people to handle publishing of ZIM files.
 
 Publishing is all about managing the central catalog/library: how it is presented and where it is made available. It is **neither about creation nor distribution**.
 
